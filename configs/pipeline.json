@@ -1,0 +1,16 @@
+{
+  "active_game": "",
+  "emulator": {
+    "adb_path": "",
+    "adb_serial": "127.0.0.1:16384"
+  },
+  "controller": {
+    "auto_execute": false
+  },
+  "runtime": {
+    "poll_interval_sec": 1.0
+  },
+  "paths": {
+    "logs_dir": "logs"
+  }
+}

@@ -1,0 +1,24 @@
+# OS & Local secrets, binaries, models & runtime caches
+.DS_Store
+.env
+*.local.json
+logs/
+bin/
+models/
+data/
+hf/
+gguf/
+lora/
+.cache/
+*.gguf
+*.safetensors
+*.gguf.bak
+*.gguf.downloading
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/

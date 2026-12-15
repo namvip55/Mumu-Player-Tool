@@ -1,0 +1,10 @@
+{
+  "game_id": "template_vision",
+  "display_name": "Game Mẫu (Vision / Màn hình)",
+  "subtitle": "Khung mẫu đa game trên MuMuPlayer",
+  "package_names": [],
+  "perception_mode": "vision",
+  "development_only": true,
+  "entrypoint": "games.template_vision.plugin:TemplateVisionGamePlugin",
+  "resolution": [1280, 720]
+}
